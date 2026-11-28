@@ -1,11 +1,13 @@
 # Hi :) <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
 ## 📝 About me
-- Fourth-year Computer Science student at Silesian University of Technology, Faculty of Applied Mathematics
-- Mostly focusing on native/cross-platform mobile app development and C#
-- Other skills include basic knowledge of Python with applications in machine learning, gamedev, assembly and maintenance of computer hardware, administration of computer systems/networks
+- Computer Science student at Silesian University of Technology, Faculty of Applied Mathematics, currently finishing master's degree with focus on machine learning
+- Mostly focusing on native/cross-platform mobile app development (Android/Kotlin Multiplatform) and backend development (C#, Kotlin, Java)
+- Using Python with applications in data sciene & machine learning
+- I also have some experience in testing and automation as well as some basic devops skills
+- Outside of work: PC building, hardware troubleshooting, maintaining home lab, board games, playing guitar
 
-[![My Skills](https://skillicons.dev/icons?i=kotlin,androidstudio,cs,dotnet,visualstudio,docker,py,pycharm,sklearn,tensorflow,godot,html,css,wordpress,cpp,java,mysql,sqlite,git,github,githubactions,latex,md,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=kotlin,androidstudio,cs,dotnet,visualstudio,docker,py,pycharm,sklearn,tensorflow,cpp,java,mysql,git,github,)](https://skillicons.dev)
 
 ## 📊 Github stats 
 <div align="center">
